@@ -1,0 +1,14 @@
+C:\Users\ruanp\Documents\Lista11\Lista11\bin\Debug\net10.0\Lista11.exe
+C:\Users\ruanp\Documents\Lista11\Lista11\bin\Debug\net10.0\Lista11.deps.json
+C:\Users\ruanp\Documents\Lista11\Lista11\bin\Debug\net10.0\Lista11.runtimeconfig.json
+C:\Users\ruanp\Documents\Lista11\Lista11\bin\Debug\net10.0\Lista11.dll
+C:\Users\ruanp\Documents\Lista11\Lista11\bin\Debug\net10.0\Lista11.pdb
+C:\Users\ruanp\Documents\Lista11\Lista11\obj\Debug\net10.0\Lista11.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ruanp\Documents\Lista11\Lista11\obj\Debug\net10.0\Lista11.AssemblyInfoInputs.cache
+C:\Users\ruanp\Documents\Lista11\Lista11\obj\Debug\net10.0\Lista11.AssemblyInfo.cs
+C:\Users\ruanp\Documents\Lista11\Lista11\obj\Debug\net10.0\Lista11.csproj.CoreCompileInputs.cache
+C:\Users\ruanp\Documents\Lista11\Lista11\obj\Debug\net10.0\Lista11.dll
+C:\Users\ruanp\Documents\Lista11\Lista11\obj\Debug\net10.0\refint\Lista11.dll
+C:\Users\ruanp\Documents\Lista11\Lista11\obj\Debug\net10.0\Lista11.pdb
+C:\Users\ruanp\Documents\Lista11\Lista11\obj\Debug\net10.0\Lista11.genruntimeconfig.cache
+C:\Users\ruanp\Documents\Lista11\Lista11\obj\Debug\net10.0\ref\Lista11.dll
